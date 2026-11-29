@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## ProductMax store
+- Products are seeded in src/lib/products.ts (no backend yet) — simplest start; move to Lovable Cloud or Shopify when real inventory is needed.
+- Cart lives in browser localStorage via src/lib/cart.tsx; pure cart math is in src/lib/cart-logic.ts with tests — keeps logic testable without the DOM.
+- Catalog search/category filters live in the URL search params — shareable and back-button friendly.
