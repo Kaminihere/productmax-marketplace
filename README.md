@@ -1,14 +1,16 @@
-# Welcome to your Lovable project
+# Productmax Marketplace
+
+Build a shopping web app called "ProductMax". Use the exact name "ProductMax" everywhere it appears (header/logo, page titles, footer, checkout). It has a product catalog grid with images, prices, and categories, plus search and category filters. Each product has a detail page with a description and an add-to-cart button. Include a cart drawer where shoppers can change quantities and remove items, and a checkout page with a shipping form and an order summary that shows the subtotal and total. Keep the cart saved in the browser between visits. Use clean, modern, mobile-friendly styling, and seed it with about 12 sample products across 3-4 categories.
 
 This project was built with [Lovable](https://lovable.dev).
 
 ## Build with Lovable
 
-Open your project in the [Lovable editor](https://lovable.dev) and keep building.
+Continue developing this project in the [Lovable editor](https://lovable.dev/projects/6a5ce11a-4a94-49e3-9278-97ef53f44eb5).
 
 - **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
-- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
+- **Stay in sync**: every change made in Lovable is committed straight to this repository.
+- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
 
 ## Development
 
@@ -20,10 +22,3 @@ cd <repository-name>
 npm i
 npm run dev
 ```
-
-## Built with
-
-- TanStack Start
-- TypeScript
-- React
-- Tailwind CSS
